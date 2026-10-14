@@ -1,5 +1,3 @@
-# 05 Validation Commands
-
 This runbook provides executable CLI commands for validating local builds, DNS resolution, edge CDN responses, IAM policies, and automated deployments.
 
 ---
