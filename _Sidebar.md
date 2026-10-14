@@ -26,6 +26,11 @@
 * [DNS, Domain, & SSL Issues](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#-dns-domain--ssl-issues)   
 
 [**04 IAM Model**](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model)   
+* [Security Architecture & Principles](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model#%EF%B8%8F-security-architecture--principles)   
+* [User Access & Identity](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model#-user-access--identity)   
+* [Service Account Architecture](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model#-service-account-architecture)   
+* [Secret Management](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model#-secret-management)   
+* [End-to-End Authentication Flow](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model#-end-to-end-authentication-flow)   
 
 [**05 Validation Commands**](https://github.com/benweston/app-portfolio/wiki/05-Validation-Commands)   
 
