@@ -17,41 +17,42 @@
 
 <div align="justify">
 
-#### [01 User Guide](01-User-Guide)
+### [01 User Guide](https://github.com/benweston/app-portfolio/wiki/01-User-Guide)
 * [System Overview](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#-system-overview)   
 * [Workstation Prerequisites](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#-workstation-prerequisites)   
 * [Quick Start & Local Commands](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#-quick-start--local-commands)   
 * [Repository & Source Structure](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#-repository--source-structure)   
 * [Content & Layout Management](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#%EF%B8%8F-content--layout-management)   
 
-#### [02 Operations Guide](02-Operations-Guide)
-- Hosting Infrastructure (Google Cloud & Firebase Multisite)
-- Trunk-Based Delivery Lifecycle
-- GitHub Actions CI/CD Pipelines
-- Release Management & Promotion Workflow
-- Emergency Rollback Procedures
+### [02 Operations Guide](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide)   
+* [Core Principles & Ruleset](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#%EF%B8%8F-core-principles--ruleset)   
+* [Environment Architecture](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#-environment-architecture)   
+* [Delivery Lifecycle](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#-delivery-lifecycle)   
+* [CI/CD Automation Pipelines (GitHub Actions)](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#-cicd-automation-pipelines-github-actions)   
+* [Step-by-Step Developer Workflows](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#%EF%B8%8F-step-by-step-developer-workflows)   
+* [Manual CLI Fallbacks](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#-manual-cli-fallbacks)   
 
-#### [03 Troubleshooting](03-Troubleshooting)
+### [03 Troubleshooting](03-Troubleshooting)
 - Local Type-Checking & Build Errors
 - Firebase Hosting & Content Hash Failures
 - CI/CD Authentication & Workflow Failures
 - DNS Resolution & SSL Provisioning Delays
 - Theme Toggle & FOUC Diagnostics
 
-#### [04 IAM Model](04-IAM-Model)
+### [04 IAM Model](04-IAM-Model)
 - Principle of Least Privilege (PoLP)
 - User Access & Ownership
 - Service Account Architecture (`github-actions-deployer`)
 - Secret Management (`FIREBASE_SERVICE_ACCOUNT`)
 - End-to-End Authentication Flow
 
-#### [05 Validation Commands](05-Validation-Commands)
+### [05 Validation Commands](05-Validation-Commands)
 - Local Development & Build Checks
 - Edge CDN & DNS Verification
 - Firebase Multisite Targets Inspection
 - Automated CI/CD Pipeline Verification
 
-#### [06 FAQ](06-FAQ)
+### [06 FAQ](06-FAQ)
 - Frequently Asked Questions regarding branching, release gating, stack scope, and localisation.
 
 </div>
