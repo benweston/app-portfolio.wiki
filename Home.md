@@ -32,12 +32,11 @@
 * [Step-by-Step Developer Workflows](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#%EF%B8%8F-step-by-step-developer-workflows)   
 * [Manual CLI Fallbacks](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#-manual-cli-fallbacks)   
 
-### [03 Troubleshooting](03-Troubleshooting)
-- Local Type-Checking & Build Errors
-- Firebase Hosting & Content Hash Failures
-- CI/CD Authentication & Workflow Failures
-- DNS Resolution & SSL Provisioning Delays
-- Theme Toggle & FOUC Diagnostics
+### [03 Troubleshooting](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting)
+* [Build & Compilation Issues](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#-build--compilation-issues)   
+* [Firebase Deployment Issues](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#%EF%B8%8F-firebase-deployment-issues)   
+* [GitHub Actions Pipeline Failures](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#-github-actions-pipeline-failures)   
+* [DNS, Domain, & SSL Issues](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#-dns-domain--ssl-issues)   
 
 ### [04 IAM Model](04-IAM-Model)
 - Principle of Least Privilege (PoLP)
