@@ -39,11 +39,11 @@
 * [DNS, Domain, & SSL Issues](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#-dns-domain--ssl-issues)   
 
 ### [04 IAM Model](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model)
-- Principle of Least Privilege (PoLP)
-- User Access & Ownership
-- Service Account Architecture (`github-actions-deployer`)
-- Secret Management (`FIREBASE_SERVICE_ACCOUNT`)
-- End-to-End Authentication Flow
+* [Security Architecture & Principles](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model#%EF%B8%8F-security-architecture--principles)   
+* [User Access & Identity](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model#-user-access--identity)   
+* [Service Account Architecture](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model#-service-account-architecture)   
+* [Secret Management](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model#-secret-management)   
+* [End-to-End Authentication Flow](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model#-end-to-end-authentication-flow)   
 
 ### [05 Validation Commands](05-Validation-Commands)
 - Local Development & Build Checks
