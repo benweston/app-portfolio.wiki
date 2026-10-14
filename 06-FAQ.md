@@ -1,5 +1,4 @@
 
----
 
 ### Q1: Why is Staging on a subdomain (`stage.benweston.site`) instead of a git branch?
 **A:** In modern **Trunk-Based Development**, environments are deployment targets, not git branches. Long-lived environment branches (`develop`, `stage`) cause "merge hell", branch drift, and build discrepancies. By maintaining a single trunk (`main`), every commit is automatically compiled and validated on `stage.benweston.site`, giving you a live replica on Google's Edge CDN without git friction.
