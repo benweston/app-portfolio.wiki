@@ -52,7 +52,7 @@
 * [4. Google Cloud IAM Validation](https://github.com/benweston/app-portfolio/wiki/05-Validation-Commands#%EF%B8%8F-4-google-cloud-iam-validation)   
 * [5. GitHub Actions Pipeline Validation](https://github.com/benweston/app-portfolio/wiki/05-Validation-Commands#-5-github-actions-pipeline-validation)   
 
-### [06 FAQ](06-FAQ)
+### [06 FAQ](https://github.com/benweston/app-portfolio/wiki/06-FAQ)
 - Frequently Asked Questions regarding branching, release gating, stack scope, and localisation.
 
 </div>
