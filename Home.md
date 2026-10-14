@@ -53,11 +53,3 @@
 - Frequently Asked Questions regarding branching, release gating, stack scope, and localisation.
 
 </div>
-
----
-
-<div align="center">
-
-[Ben Weston](https://github.com/benweston) | 2026
-
-</div>
