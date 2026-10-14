@@ -45,7 +45,7 @@
 * [Secret Management](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model#-secret-management)   
 * [End-to-End Authentication Flow](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model#-end-to-end-authentication-flow)   
 
-### [05 Validation Commands](05-Validation-Commands)
+### [05 Validation Commands](https://github.com/benweston/app-portfolio/wiki/05-Validation-Commands)
 - Local Development & Build Checks
 - Edge CDN & DNS Verification
 - Firebase Multisite Targets Inspection
