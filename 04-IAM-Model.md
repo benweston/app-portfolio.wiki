@@ -1,5 +1,3 @@
-# 04 IAM Model & Security Architecture
-
 This document specifies the identity and access management (IAM) model, service account architecture, and least-privilege security controls governing **[benweston.site](https://benweston.site/)**.
 
 ---
