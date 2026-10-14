@@ -38,7 +38,7 @@
 * [GitHub Actions Pipeline Failures](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#-github-actions-pipeline-failures)   
 * [DNS, Domain, & SSL Issues](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#-dns-domain--ssl-issues)   
 
-### [04 IAM Model](04-IAM-Model)
+### [04 IAM Model](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model)
 - Principle of Least Privilege (PoLP)
 - User Access & Ownership
 - Service Account Architecture (`github-actions-deployer`)
