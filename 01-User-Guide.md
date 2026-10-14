@@ -1,5 +1,3 @@
-# 01 User Guide
-
 This guide covers the technical architecture, workstation setup, local development workflow, and content management for **[benweston.site](https://benweston.site/)**.
 
 ---
