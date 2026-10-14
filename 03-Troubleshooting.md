@@ -1,5 +1,3 @@
-# 03 Troubleshooting
-
 This guide provides diagnostics, root cause analyses, and verified resolutions for common operational, build, and deployment issues.
 
 ---
