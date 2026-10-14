@@ -46,10 +46,11 @@
 * [End-to-End Authentication Flow](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model#-end-to-end-authentication-flow)   
 
 ### [05 Validation Commands](https://github.com/benweston/app-portfolio/wiki/05-Validation-Commands)
-- Local Development & Build Checks
-- Edge CDN & DNS Verification
-- Firebase Multisite Targets Inspection
-- Automated CI/CD Pipeline Verification
+* [1. Local Workstation & Build Validation](https://github.com/benweston/app-portfolio/wiki/05-Validation-Commands#-1-local-workstation--build-validation)   
+* [2. DNS & Edge CDN Validation](https://github.com/benweston/app-portfolio/wiki/05-Validation-Commands#-2-dns--edge-cdn-validation)   
+* [3. Firebase Multisite CLI Validation](https://github.com/benweston/app-portfolio/wiki/05-Validation-Commands#-3-firebase-multisite-cli-validation)   
+* [4. Google Cloud IAM Validation](https://github.com/benweston/app-portfolio/wiki/05-Validation-Commands#%EF%B8%8F-4-google-cloud-iam-validation)   
+* [5. GitHub Actions Pipeline Validation](https://github.com/benweston/app-portfolio/wiki/05-Validation-Commands#-5-github-actions-pipeline-validation)   
 
 ### [06 FAQ](06-FAQ)
 - Frequently Asked Questions regarding branching, release gating, stack scope, and localisation.
