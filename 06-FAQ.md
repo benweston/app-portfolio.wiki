@@ -1,4 +1,3 @@
-# 06 Frequently Asked Questions (FAQ)
 
 ---
 
