@@ -20,10 +20,10 @@
 * [Manual CLI Fallbacks](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#manual-cli-fallbacks)
 
 [**03 Troubleshooting**](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting)   
-* [Build & Compilation Issues](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#-build--compilation-issues)   
-* [Firebase Deployment Issues](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#%EF%B8%8F-firebase-deployment-issues)   
-* [GitHub Actions Pipeline Failures](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#-github-actions-pipeline-failures)   
-* [DNS, Domain, & SSL Issues](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#-dns-domain--ssl-issues)   
+* [Build & Compilation Issues](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#build--compilation-issues)   
+* [Firebase Deployment Issues](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#firebase-deployment-issues)   
+* [GitHub Actions Pipeline Failures](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#github-actions-pipeline-failures)   
+* [DNS, Domain, & SSL Issues](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#dns-domain--ssl-issues)   
 
 [**04 IAM Model**](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model)   
 * [Security Architecture & Principles](https://github.com/benweston/app-portfolio/wiki/04-IAM-Model#%EF%B8%8F-security-architecture--principles)   
