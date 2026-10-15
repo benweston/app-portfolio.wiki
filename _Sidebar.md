@@ -5,11 +5,11 @@
 **Documentation**   
 
 [**01 User Guide**](https://github.com/benweston/app-portfolio/wiki/01-User-Guide)   
-* [System Overview](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#-system-overview)   
-* [Workstation Prerequisites](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#-workstation-prerequisites)   
-* [Quick Start & Local Commands](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#-quick-start--local-commands)   
-* [Repository & Source Structure](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#-repository--source-structure)   
-* [Content & Layout Management](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#%EF%B8%8F-content--layout-management)   
+* [System Overview](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#system-overview)   
+* [Workstation Prerequisites](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#workstation-prerequisites)   
+* [Quick Start & Local Commands](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#quick-start--local-commands)   
+* [Repository & Source Structure](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#repository--source-structure)   
+* [Content & Layout Management](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#content--layout-management)   
 
 [**02 Operations Guide**](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide)   
 * [Core Principles & Ruleset](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#%EF%B8%8F-core-principles--ruleset)   
