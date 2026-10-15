@@ -12,12 +12,12 @@
 * [Content & Layout Management](https://github.com/benweston/app-portfolio/wiki/01-User-Guide#content--layout-management)   
 
 [**02 Operations Guide**](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide)   
-* [Core Principles & Ruleset](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#%EF%B8%8F-core-principles--ruleset)   
-* [Environment Architecture](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#-environment-architecture)   
-* [Delivery Lifecycle](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#-delivery-lifecycle)   
-* [CI/CD Automation Pipelines (GitHub Actions)](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#-cicd-automation-pipelines-github-actions)   
-* [Step-by-Step Developer Workflows](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#%EF%B8%8F-step-by-step-developer-workflows)   
-* [Manual CLI Fallbacks](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#-manual-cli-fallbacks)   
+* [Core Principles & Ruleset](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#core-principles--ruleset)   
+* [Environment Architecture](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#environment-architecture)   
+* [Delivery Lifecycle](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#delivery-lifecycle)   
+* [CI/CD Automation Pipelines (GitHub Actions)](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#cicd-automation-pipelines-github-actions)   
+* [Step-by-Step Developer Workflows](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#step-by-step-developer-workflows)   
+* [Manual CLI Fallbacks](https://github.com/benweston/app-portfolio/wiki/02-Operations-Guide#manual-cli-fallbacks)
 
 [**03 Troubleshooting**](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting)   
 * [Build & Compilation Issues](https://github.com/benweston/app-portfolio/wiki/03-Troubleshooting#-build--compilation-issues)   
