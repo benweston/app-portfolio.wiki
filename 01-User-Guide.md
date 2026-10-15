@@ -23,10 +23,10 @@
 - **Enterprise Engineering Pillars:** Highlighting enterprise Linux systems (Red Hat, SUSE, Debian), developer productivity tooling (`dx-*`), and Google Cloud infrastructure.   
 - **Fast, Accessible Typography:** Self-hosted Atkinson Hyperlegible typeface with zero layout shifts and instant dark/light mode toggling.   
 
+</div>
+
 > [!NOTE]
 > **Stack Scope:** TypeScript is utilised strictly as internal tooling for Astro's static type-checking and component props.  It is **not** part of any highlighted personal engineering stack.   
-
-</div>
 
 ## Workstation Prerequisites
 
