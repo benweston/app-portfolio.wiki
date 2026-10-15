@@ -15,6 +15,8 @@
 
 ## System Overview
 
+<div align="justify">
+
 `app-portfolio` is a repository powering a simple static website. It is engineered with a strict focus on:   
 
 - **Zero-JS by Default:** Maximising performance, SEO indexing, and accessibility with [Astro](https://astro.build/) (v5.x).   
@@ -24,7 +26,11 @@
 > [!NOTE]
 > **Stack Scope:** TypeScript is utilised strictly as internal tooling for Astro's static type-checking and component props.  It is **not** part of any highlighted personal engineering stack.   
 
+</div>
+
 ## Workstation Prerequisites
+
+<div align="justify">
 
 Ensure your local development workstation satisfies the following requirements:   
 
@@ -36,40 +42,73 @@ Ensure your local development workstation satisfies the following requirements:
 | **Firebase CLI** *(optional local)* | `^15.33.0` | Available locally via `npx firebase` |
 | **Google Cloud CLI** *(optional)* | `>=490.0` | `gcloud --version` |
 
+</div>
+
 ## Quick Start & Local Commands
+
+<div align="justify">
 
 All development commands are executed from the repository root:   
 
+</div>
+
 ### 1. Install Dependencies
+
+<div align="justify">
+
 ```bash
 npm install
 ```
 
+</div>
+
 ### 2. Start the Local Development Server
+
+<div align="justify">
+
 ```bash
 npm run dev
 ```
 Launches Astro's local dev server at **`http://localhost:4321`** with hot module replacement (HMR).   
 
+</div>
+
 ### 3. Run Static Diagnostics & Type Checking
+
+<div align="justify">
+
 ```bash
 npx astro check
 ```
 Runs Astro's diagnostic suite across all `.astro`, `.ts`, and content collection files. Ensures prop integrity and import validity.   
 
+</div>
+
 ### 4. Build Production Static Assets
+
+<div align="justify">
+
 ```bash
 npm run build
 ```
 Compiles and optimises static HTML, CSS, fonts, and WebP images into the `dist/` directory.   
 
+</div>
+
 ### 5. Preview Production Build Locally
+
+<div align="justify">
+
 ```bash
 npm run preview
 ```
 Spins up a local HTTP server serving the compiled `dist/` folder to verify production behaviour prior to staging deployment.   
 
+</div>
+
 ## Repository & Source Structure
+
+<div align="justify">
 
 ```text
 app-portfolio/
@@ -90,9 +129,13 @@ app-portfolio/
 └── GEMINI.md               # Persistent AI agent instructions and project context
 ```
 
+</div>
+
 ## Content & Layout Management
 
 ### Modifying Global Constants
+
+<div align="justify">
 
 Site title and default descriptions are managed in [`src/consts.ts`](https://github.com/benweston/app-portfolio/blob/main/src/consts.ts):   
 
@@ -101,7 +144,11 @@ export const SITE_TITLE = 'Ben Weston';
 export const SITE_DESCRIPTION = 'Personal portfolio showcasing enterprise Linux architecture, systems engineering, developer productivity tooling, and cloud infrastructure.';
 ```
 
+</div>
+
 ### Core Engineering Focus Cards
+
+<div align="justify">
 
 The landing page displays three core workflow cards in strict order within [`src/pages/index.astro`](https://github.com/benweston/app-portfolio/blob/main/src/pages/index.astro):   
 
@@ -109,7 +156,13 @@ The landing page displays three core workflow cards in strict order within [`src
 2. **Software & DX:** Workstation automation (`dx-*`), CI/CD pipelines, Bash scripting, Python development.   
 3. **Cloud & Architecture:** Google Cloud infrastructure, Terraform (IaC), containerised services (Docker), edge delivery.   
 
+</div>
+
 ### Theme & Styling Architecture
+
+<div align="justify">
 
 - **Global Styles:** Controlled in [`src/styles/global.css`](https://github.com/benweston/app-portfolio/blob/main/src/styles/global.css) using semantic CSS custom properties (`--bg-body`, `--bg-surface`, `--accent`, `--border-color`).   
 - **FOUC Prevention:** [`src/components/BaseHead.astro`](https://github.com/benweston/app-portfolio/blob/main/src/components/BaseHead.astro) executes an inline, blocking script in `<head>` that inspects `localStorage.getItem('theme')` or system `prefers-color-scheme` before DOM rendering, completely eliminating flash of unstyled content.   
+
+</div>
