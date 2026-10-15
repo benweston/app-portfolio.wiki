@@ -2,8 +2,8 @@
     <img
         src="https://raw.githubusercontent.com/benweston/app-portfolio/main/assets/banners/main-banner.png"
         alt="Ben Weston - Enterprise Linux & Cloud Architecture"
-        width="1300"
-        height="180"
+        width="1100"
+        height="150"
     />
 </a>
 
