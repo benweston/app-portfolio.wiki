@@ -7,8 +7,6 @@
     />
 </a>
 
-# Documentation
-
 <div align="justify">
 
 > Operational guidance, architecture references, and release engineering standards for **[benweston.site](https://benweston.site/)**.   
